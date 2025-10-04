@@ -1,4 +1,4 @@
-# Job Tracker Pro 🚀
+# CareerQuest Job Tracker Pro 🚀
 
 A full-stack job tracking application with gamified UX, AI-powered resume insights, and modern drag-and-drop Kanban board interface.
 
@@ -355,7 +355,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you encounter any issues or have questions:
 
-1. Check the [Issues](https://github.com/your-repo/issues) page
+1. Check the [Issues](https://github.com/Vikhram-S/CareerQuest/issues) page
 2. Create a new issue with detailed information
 3. Contact the development team
 
